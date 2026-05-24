@@ -1,0 +1,48 @@
+<svg width="1100" height="720" viewBox="0 0 1100 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Wedding brand social launch image</title>
+  <desc id="desc">A polished social launch board for a wedding brand, mixing short-form content cards with campaign analytics.</desc>
+  <defs>
+    <linearGradient id="bg" x1="112" y1="56" x2="1006" y2="663" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17242B"/>
+      <stop offset=".48" stop-color="#080B10"/>
+      <stop offset="1" stop-color="#1B1714"/>
+    </linearGradient>
+    <linearGradient id="soft" x1="188" y1="100" x2="831" y2="608" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5EBD6"/>
+      <stop offset="1" stop-color="#B69A6E"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="171" y1="82" x2="966" y2="654" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#0EA5B7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1100" height="720" rx="36" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1097" height="717" rx="34.5" stroke="#E5FEFF" stroke-opacity=".12" stroke-width="3"/>
+  <g transform="translate(132 80)">
+    <rect width="246" height="452" rx="30" fill="#101821" stroke="#E5FEFF" stroke-opacity=".14"/>
+    <rect x="24" y="28" width="198" height="302" rx="22" fill="url(#soft)" fill-opacity=".16"/>
+    <circle cx="123" cy="170" r="72" fill="#F5EBD6" fill-opacity=".12" stroke="#F5EBD6" stroke-opacity=".3"/>
+    <path d="M80 202C105 142 143 142 166 202" stroke="#F5EBD6" stroke-opacity=".72" stroke-width="9" stroke-linecap="round"/>
+    <rect x="42" y="366" width="112" height="12" rx="6" fill="#67E8F9"/>
+    <rect x="42" y="398" width="156" height="10" rx="5" fill="#E5FEFF" fill-opacity=".19"/>
+  </g>
+  <g transform="translate(438 122)">
+    <rect width="232" height="356" rx="28" fill="#111923" stroke="#E5FEFF" stroke-opacity=".13"/>
+    <rect x="28" y="30" width="176" height="178" rx="18" fill="#67E8F9" fill-opacity=".09"/>
+    <path d="M70 172L110 106L158 172" stroke="url(#cyan)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="28" y="248" width="110" height="12" rx="6" fill="#67E8F9"/>
+    <rect x="28" y="280" width="160" height="10" rx="5" fill="#E5FEFF" fill-opacity=".2"/>
+  </g>
+  <g transform="translate(732 84)">
+    <rect width="240" height="432" rx="30" fill="#101821" stroke="#E5FEFF" stroke-opacity=".14"/>
+    <rect x="28" y="34" width="118" height="13" rx="6.5" fill="#67E8F9"/>
+    <rect x="28" y="76" width="178" height="10" rx="5" fill="#E5FEFF" fill-opacity=".2"/>
+    <circle cx="120" cy="202" r="86" fill="#67E8F9" fill-opacity=".08" stroke="#67E8F9" stroke-opacity=".38" stroke-width="10"/>
+    <path d="M84 204L112 232L164 170" stroke="#67E8F9" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="34" y="346" width="48" height="42" rx="9" fill="#67E8F9" fill-opacity=".5"/>
+    <rect x="98" y="318" width="48" height="70" rx="9" fill="#67E8F9" fill-opacity=".72"/>
+    <rect x="162" y="286" width="38" height="102" rx="9" fill="#67E8F9"/>
+  </g>
+  <path d="M224 590C348 522 452 606 558 538C674 464 740 520 902 612" stroke="#F5EBD6" stroke-opacity=".36" stroke-width="8" stroke-linecap="round"/>
+  <path d="M216 612C348 546 458 628 578 558C688 494 746 544 908 636" stroke="#67E8F9" stroke-opacity=".35" stroke-width="6" stroke-linecap="round"/>
+</svg>

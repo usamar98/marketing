@@ -1,0 +1,35 @@
+<svg width="1100" height="720" viewBox="0 0 1100 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Luxury real estate campaign image</title>
+  <desc id="desc">A refined campaign board for a luxury real estate launch with architectural forms and conversion data.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1100" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10161E"/>
+      <stop offset=".52" stop-color="#080B10"/>
+      <stop offset="1" stop-color="#1D1A13"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="204" y1="94" x2="830" y2="648" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1E1AE"/>
+      <stop offset="1" stop-color="#877244"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="141" y1="82" x2="1010" y2="619" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#0EA5B7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1100" height="720" rx="36" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1097" height="717" rx="34.5" stroke="#E5FEFF" stroke-opacity=".12" stroke-width="3"/>
+  <path d="M122 596L272 232L410 596H122Z" fill="url(#gold)" fill-opacity=".24" stroke="#F1E1AE" stroke-opacity=".35"/>
+  <path d="M318 596L526 128L742 596H318Z" fill="#E5FEFF" fill-opacity=".06" stroke="#E5FEFF" stroke-opacity=".14"/>
+  <path d="M638 596L800 252L978 596H638Z" fill="url(#gold)" fill-opacity=".16" stroke="#F1E1AE" stroke-opacity=".24"/>
+  <rect x="84" y="70" width="302" height="74" rx="18" fill="#111A23" stroke="#E5FEFF" stroke-opacity=".12"/>
+  <rect x="112" y="96" width="138" height="12" rx="6" fill="#67E8F9"/>
+  <rect x="112" y="122" width="220" height="8" rx="4" fill="#E5FEFF" fill-opacity=".22"/>
+  <g transform="translate(760 88)">
+    <rect width="238" height="172" rx="20" fill="#111A23" stroke="#E5FEFF" stroke-opacity=".12"/>
+    <circle cx="74" cy="78" r="38" fill="#67E8F9" fill-opacity=".13" stroke="#67E8F9" stroke-opacity=".6" stroke-width="8"/>
+    <path d="M144 54H202M144 86H190M144 118H174" stroke="#E5FEFF" stroke-opacity=".28" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <path d="M96 624C282 510 404 530 534 408C672 279 792 270 1004 144" stroke="url(#cyan)" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="534" cy="408" r="13" fill="#67E8F9"/>
+  <circle cx="792" cy="270" r="11" fill="#F1E1AE"/>
+</svg>
